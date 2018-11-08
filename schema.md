@@ -16,6 +16,7 @@
 | **column name** | **data type** | **details** |
 |-----------------|-----------|---------|
 | `id`              |  integer | not null, primary key        |
+| `title`        |  string  | not null        |
 | `flashcards`        |  text  | not null        |
 | `author_id`           |  integer  | not null, indexed, foreign key        |
 | `category` |  string  | not null       |
