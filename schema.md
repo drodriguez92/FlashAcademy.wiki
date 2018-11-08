@@ -36,5 +36,5 @@
 | `updated_at`      | datetime | not null        |
 * user_id references `users`
 * deck_id references `decks`
-* index on [:deck_id, :user_id], unique: true
-* index on :user_id, unique: true
+* index on `[:deck_id, :user_id], unique: true`
+* index on `:user_id, unique: true`
