@@ -22,7 +22,7 @@
 | `author_id`           |  integer  | not null, indexed, foreign key        |
 | `created_at`      | datetime | not null        |
 | `updated_at`      | datetime | not null        |
-* author_id references `users`
+* `author_id` references `users`
 * index on `author_id`
 
 ## `tags`
@@ -34,7 +34,7 @@
 | `subject`        |  string  | not null        |
 | `created_at`      | datetime | not null        |
 | `updated_at`      | datetime | not null        |
-* user_id references `users`
-* deck_id references `decks`
+* `user_id` references `users`
+* `deck_id` references `decks`
 * index on `[:deck_id, :user_id], unique: true`
 * index on `:user_id, unique: true`
