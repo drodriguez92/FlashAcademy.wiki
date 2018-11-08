@@ -2,13 +2,13 @@
 `{`
   `entities: {`
     `decks: {`
-      ``1: {``
+      `1: {`
         `id: 1,`
         `title: State Capitals`
         `flashcards: {New York: "Albany", California: Sacramento, Texas: "Dallas"}`
         `authorId: 23,`
         `taggerIds: [23]`
-        `tags: [History]`
+        `tags: ["History"]`
       `},`
       `2: {`
         `id: 2,`
@@ -16,7 +16,7 @@
         `flashcards: {Femur: "Thighbone", Vertebra: "Small bones forming the backbone"}`
         `authorId: 9,`
         `taggerIds: [9]`
-        `tags: [MCATS, Biology]`
+        `tags: ["MCATS", "Biology"]`
       `},`
       `3: {`
         `id: 3,`
@@ -24,7 +24,7 @@
         `flashcards: {Circulatory system: "Circulates blood around the body", Digestive system: "Eliminates waste from the body"`
         `authorId: 9,`
         `taggerIds: [9]`
-        `tags: [MCATS, Biology]`
+        `tags: ["MCATS", "Biology"]`
       `}`
     `},`
     `users: {`
