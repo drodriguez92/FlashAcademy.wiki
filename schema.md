@@ -19,7 +19,7 @@
 | `title`        |  string  | not null        |
 | `flashcards`        |  text  | not null        |
 | `author_id`           |  integer  | not null, indexed, foreign key        |
-| `category` |  string  | not null       |
+| `tags` |  string  | not null       |
 | `created_at`      | datetime | not null        |
 | `updated_at`      | datetime | not null        |
 * author_id references `users`
