@@ -1,7 +1,7 @@
 # Sample State
 ```json
-`{
-  "entities": {
+{
+  entities: {
     "decks": {
       1: {
         id: 1,
