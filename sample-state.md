@@ -1,5 +1,5 @@
 # Sample State
-```
+``` JSON
 {
   entities: {
     decks: {
