@@ -2,7 +2,7 @@
 ``` javascript
 {
   entities: {
-    decks: {
+     decks: {
       1: {
         id: 1,
         title: State Capitals,
@@ -23,7 +23,6 @@
         flashcards: {Circulatory system: "Circulates blood around the body", 
                      Digestive system: "Eliminates waste from the body"},
         authorId: 9,
-        taggerIds: [9],
         tags: ["MCATS", "Biology"]
       }
     },
@@ -31,14 +30,12 @@
       9: {
         id: 9,
         username: "med_student123",
-        authoredDeckIds: [2, 3],
-        taggedDeckIds: [2, 3]
+        authoredDeckIds: [2, 3]
       },
       23: {
         id: 23,
         username: "middle_schooler123",
-        authoredDeckIds: [1],
-        taggedDeckIds: [1]
+        authoredDeckIds: [1]
       }
     }
   },
