@@ -3,7 +3,7 @@ Welcome to the FlashAcademy wiki!
 
 FlashAcademy Live
 
-* [MVP List](https://github.com/drodriguez92/FlashAcademy/wiki/mvp-list)
+* [MVP list](https://github.com/drodriguez92/FlashAcademy/wiki/mvp-list)
 * [Schema](https://github.com/drodriguez92/FlashAcademy/wiki/schema)
 * [Sample State](https://github.com/drodriguez92/FlashAcademy/wiki/sample-state)
 * [Frontend routes and components](https://github.com/drodriguez92/FlashAcademy/wiki/frontend-routes)
